@@ -1,0 +1,5 @@
+torch>=2.4
+torchvision>=0.19
+numpy
+Pillow
+# Optional for rendering the case-study graphics: matplotlib
